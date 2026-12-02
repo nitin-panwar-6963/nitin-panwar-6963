@@ -40,7 +40,7 @@
 </div>
 
 <p align="center">
-  <a href="PORTFOLIO_URL"><img src="https://img.shields.io/badge/View%20my%20portfolio-38d6ff?style=for-the-badge&logo=vercel&logoColor=03040a&labelColor=03040a" /></a>
+  <a href="https://nitin-panwar-portfolio.vercel.app"><img src="https://img.shields.io/badge/View%20my%20portfolio-38d6ff?style=for-the-badge&logo=vercel&logoColor=03040a&labelColor=03040a" /></a>
   <a href="https://drive.google.com/file/d/1yGCuo4AQB50YzYjTYV2uwPQDbLXzUntJ/view?usp=drivesdk"><img src="https://img.shields.io/badge/Internship%20Certificate-a78bfa?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=03040a" /></a>
 </p>
 
