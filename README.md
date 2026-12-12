@@ -65,8 +65,41 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></p>
 
-<h2 align="center">🧰 Tech Stack</h2>
+<h2 align="center">🧰 Tech Stack &amp; Currently Learning</h2>
 
+<div align="center">
+<table>
+  <tr>
+    <td width="540" align="center" valign="middle">
+      <img src="./assets/tech-globe.svg" alt="Rotating globe of my tech stack" width="520" />
+    </td>
+    <td width="360" valign="top">
+      <h3>📚 Currently Learning</h3>
+      <ul>
+        <li>Kubernetes &amp; Helm: packaging and scaling apps</li>
+        <li>Terraform modules for reusable infrastructure</li>
+        <li>AWS / Azure architecture for multi-cloud setups</li>
+        <li>DevSecOps: secure, scanned pipelines end to end</li>
+        <li>Observability with Prometheus, Grafana &amp; Loki</li>
+      </ul>
+      <h3>🎯 What I Build</h3>
+      <ul>
+        <li>CI/CD pipelines with Jenkins &amp; GitHub Actions</li>
+        <li>Containerized apps on Docker &amp; Kubernetes</li>
+        <li>Infrastructure as Code with Terraform &amp; Ansible</li>
+      </ul>
+      <h3>✍️ Blog</h3>
+      <ul>
+        <li><a href="PORTFOLIO_URL/blogs">Notes from the pipeline</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+</div>
+
+<details>
+<summary><b>📂 See my full stack by category</b></summary>
+<br/>
 <div align="center">
 <table>
   <tr>
@@ -121,6 +154,8 @@
   </tr>
 </table>
 </div>
+
+</details>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></p>
 
@@ -248,16 +283,6 @@
   </tr>
 </table>
 </div>
-
-<h2 align="center">📚 Currently Learning</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Kubernetes%20%26%20Helm-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform%20Modules-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20%2F%20Azure%20Architecture-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/DevSecOps-38d6ff?style=for-the-badge&labelColor=03040a" />
-  <img src="https://img.shields.io/badge/Observability-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-</p>
 
 <!--
   Achievements: uncomment only after you have verified the result officially.
