@@ -22,6 +22,10 @@
   I build automated CI/CD pipelines, containerized workloads and DevSecOps workflows for reliable cloud infrastructure and high-availability deployments.
 </p>
 
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Terminal: whoami - Nitin Panwar, Cloud and DevOps Engineer" width="860" />
+</p>
+
 <div align="center">
 <table>
   <tr>
@@ -40,8 +44,23 @@
 </div>
 
 <p align="center">
-  <a href="https://nitin-panwar-portfolio.vercel.app"><img src="https://img.shields.io/badge/View%20my%20portfolio-38d6ff?style=for-the-badge&logo=vercel&logoColor=03040a&labelColor=03040a" /></a>
+  <a href="PORTFOLIO_URL"><img src="https://img.shields.io/badge/View%20my%20portfolio-38d6ff?style=for-the-badge&logo=vercel&logoColor=03040a&labelColor=03040a" /></a>
   <a href="https://drive.google.com/file/d/1yGCuo4AQB50YzYjTYV2uwPQDbLXzUntJ/view?usp=drivesdk"><img src="https://img.shields.io/badge/Internship%20Certificate-a78bfa?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=03040a" /></a>
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></p>
+
+<h2 align="center">⚙️ How I Ship</h2>
+
+<p align="center">
+  <img src="./assets/pipeline.svg" alt="CI/CD flow: GitHub, Jenkins, SonarQube, Trivy, Docker, Kubernetes, AWS" width="880" />
+</p>
+
+<p align="center">
+  Code on <b>GitHub</b> → <b>Jenkins</b> builds → <b>SonarQube</b> quality gate → <b>Trivy</b> image scan → <b>Docker</b> image → <b>Kubernetes</b> on <b>AWS</b>
+</p>
+<p align="center">
+  <i>with <b>Terraform</b> and <b>Ansible</b> defining the infrastructure and servers as code.</i>
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></p>
@@ -56,7 +75,7 @@
   </tr>
   <tr>
     <td align="center"><b>☁️ Cloud</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" alt="AWS, Azure" /><br/><sub>AWS: EC2 · ELB · ECS · EKS · ASG · Lambda · DynamoDB · S3 · CloudFormation · IAM · VPC</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" alt="AWS, Azure" /><br/><i>AWS: EC2 · ELB · ECS · EKS · ASG · Lambda · DynamoDB · S3 · CloudFormation · IAM · VPC</i></td>
   </tr>
   <tr>
     <td align="center"><b>🏗️ Infrastructure as Code</b></td>
@@ -71,7 +90,7 @@
     <td align="center">
       <img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" alt="Docker, Kubernetes" />
       <img src="https://img.shields.io/badge/Helm-Learning-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" /><br/>
-      <sub>Deployments · Services · Ingress · HPA · VPA · Probes · ConfigMaps · Secrets · PVC · Namespaces</sub>
+      <i>Deployments · Services · Ingress · HPA · VPA · Probes · ConfigMaps · Secrets · PVC · Namespaces</i>
     </td>
   </tr>
   <tr>
@@ -98,7 +117,7 @@
   </tr>
   <tr>
     <td align="center"><b>🖥️ OS, Scripting &amp; Networking</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx&theme=dark" alt="Linux, Ubuntu, Bash, Nginx" /><br/><sub>TCP/IP · DNS · HTTP/HTTPS · Docker networking · Nginx reverse proxy · YAML · JSON</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx&theme=dark" alt="Linux, Ubuntu, Bash, Nginx" /><br/><i>TCP/IP · DNS · HTTP/HTTPS · Docker networking · Nginx reverse proxy · YAML · JSON</i></td>
   </tr>
 </table>
 </div>
@@ -249,6 +268,17 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></p>
 
+<h2 align="center">🐍 Contributions</h2>
+
+<!-- The snake appears after you run the "Generate Snake" workflow once (Actions tab). -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nitin-panwar-6963/nitin-panwar-6963/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nitin-panwar-6963&bg_color=03040a&color=38d6ff&line=a78bfa&point=ffffff&area=true&area_color=0e3a5a&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
+</p>
+
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
@@ -270,5 +300,10 @@
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></p>
+
+<h3 align="center">💬 Let's build something reliable together</h3>
+<p align="center">
+  <i>Open to <b>DevOps / Cloud roles &amp; internships</b>. The fastest way to reach me is email or LinkedIn.</i>
+</p>
 
 <p align="center"><i>Automate · Deploy · Scale · Secure</i> ☁️</p>
